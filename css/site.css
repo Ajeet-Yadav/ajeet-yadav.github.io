@@ -130,7 +130,7 @@ h3{font-family:var(--display);font-weight:700}
 .tool-label{font:500 11px var(--mono);color:var(--grey);text-align:center;line-height:1.3}
 
 /* ---------- Impact ---------- */
-.impact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.impact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:20px}
 .impact-card{border:1px solid var(--line);border-radius:16px;padding:28px 24px;background:var(--ink);box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
 .impact-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
 .impact-card .num{font:700 38px/1 var(--display);color:var(--accent)}
@@ -271,3 +271,5 @@ footer{border-top:1px solid var(--line);padding:28px 0}
   .jbody{padding:0 20px 22px}
   .wrap{padding:0 20px}
 }
+.honor-card.featured{grid-column:1/-1;border-left:4px solid var(--accent);background:linear-gradient(90deg,var(--ink-3),var(--ink-2) 60%)}
+.honor-card.featured .honor-title{font-size:18px;color:var(--accent)}
