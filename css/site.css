@@ -273,3 +273,28 @@ footer{border-top:1px solid var(--line);padding:28px 0}
 }
 .honor-card.featured{grid-column:1/-1;border-left:4px solid var(--accent);background:linear-gradient(90deg,var(--ink-3),var(--ink-2) 60%)}
 .honor-card.featured .honor-title{font-size:18px;color:var(--accent)}
+
+/* ---------- Rank medals ---------- */
+.rank-feature{display:grid;grid-template-columns:auto 1fr;gap:36px;align-items:center;margin-top:24px;border:1px solid var(--line);border-radius:20px;padding:28px 36px;box-shadow:var(--shadow);
+  background:radial-gradient(circle at 12% 30%,rgba(224,178,79,.16),transparent 45%),radial-gradient(circle at 30% 80%,rgba(181,112,85,.14),transparent 45%),var(--ink)}
+.medals{display:flex;gap:18px}
+.medal-wrap{margin:0;text-align:center}
+.medal{width:172px;height:auto;display:block;filter:drop-shadow(0 10px 14px rgba(59,7,16,.22));transition:transform .5s cubic-bezier(.34,1.56,.64,1)}
+.medal-wrap:hover .medal{transform:translateY(-6px) rotate(-4deg)}
+.medal-wrap:nth-child(2):hover .medal{transform:translateY(-6px) rotate(4deg)}
+.medal-wrap figcaption{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--grey);margin-top:6px}
+.rank-title{font:700 clamp(22px,2.6vw,30px)/1.2 var(--display);margin:4px 0 8px}
+.rank-title span{color:var(--accent)}
+.rank-desc{color:var(--muted);font-size:15px;margin-bottom:18px;max-width:520px}
+.score-row{display:flex;align-items:center;gap:18px}
+.score-ring{position:relative;width:64px;height:64px}
+.score-ring svg{width:64px;height:64px}
+.score-ring span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:700 14px var(--display);color:var(--accent)}
+.score-big{font:700 30px/1 var(--display);color:var(--text)}
+.score-big small{font-size:16px;color:var(--grey)}
+.score-lbl{font:500 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--grey);margin-top:4px}
+@media (max-width:820px){
+  .rank-feature{grid-template-columns:1fr;padding:24px 20px;gap:20px}
+  .medals{justify-content:center}
+  .medal{width:130px}
+}
